@@ -2,7 +2,7 @@
 
 Code and supplementary clinical validation figures for:
 
-> **"Automatic 2-Minute Walk Distance Estimation and Optimal Sensor Placement for Individuals with Lower Limb Amputation"**  
+> **"Automated Two-Minute Walk Distance Estimation and Optimal Wearable Inertial Sensor Placement for Lower Limb Amputation"**  
 > Seyed Mojtaba Mohasel, Scott Monfort, Corey A. Pew  
 > *Department of Mechanical and Industrial Engineering, Montana State University*
 
